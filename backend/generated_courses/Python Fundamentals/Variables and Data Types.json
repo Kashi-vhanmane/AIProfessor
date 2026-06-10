@@ -1,0 +1,20 @@
+{
+    "topic": "Variables and Data Types",
+    "explanation": "A variable is a container used to store data in memory. Data types define the type of value a variable can store.",
+    "real_life_example": "Storing user input in a variable",
+    "step_by_step_learning": [
+        "Declaring a variable using the `=` operator",
+        "Assigning a value to a variable",
+        "Printing the value of a variable",
+        "Using type casting to convert between data types",
+        "Understanding the concept of null and undefined"
+    ],
+    "code_example": "x = 5; print(x)",
+    "key_points": [
+        "Variables are used to store values",
+        "Data types determine the type of value a variable can store",
+        "Type casting is used to convert between data types"
+    ],
+    "common_mistake": "Assigning an incorrect data type to a variable",
+    "quiz_question": "What is the purpose of declaring a variable?"
+}

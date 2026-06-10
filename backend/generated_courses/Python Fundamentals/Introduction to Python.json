@@ -1,0 +1,20 @@
+{
+    "topic": "Introduction to Python",
+    "explanation": "Python is an interpreted, object-oriented, high-level programming language with dynamic semantics. It was created by Guido van Rossum, and released in 1991. Why Learn Python? Features of Python",
+    "real_life_example": "Understanding the basics of Python programming",
+    "step_by_step_learning": [
+        "Understanding the syntax and structure of Python code",
+        "Learning basic data types and operations",
+        "Using conditional statements to make decisions",
+        "Looping through data structures",
+        "Writing reusable functions"
+    ],
+    "code_example": "print('Hello, World!')",
+    "key_points": [
+        "Python is an interpreted language",
+        "Python is object-oriented",
+        "Python has dynamic semantics"
+    ],
+    "common_mistake": "Failing to indent code correctly",
+    "quiz_question": "What is the purpose of indentation in Python?"
+}

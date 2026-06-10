@@ -1,0 +1,20 @@
+{
+    "topic": "Installation & Setup",
+    "explanation": "To install Python, download and install the latest version from the official Python website. Set up your coding environment by installing a code editor or IDE.",
+    "real_life_example": "Setting up a new project",
+    "step_by_step_learning": [
+        "Downloading the correct version of Python for your operating system",
+        "Installing Python using the installation wizard",
+        "Setting up a code editor or IDE",
+        "Creating a new project folder and file",
+        "Writing your first Python script"
+    ],
+    "code_example": "pip install python",
+    "key_points": [
+        "Python can be installed on Windows, macOS, or Linux",
+        "The installation process is straightforward",
+        "A code editor or IDE is necessary for coding"
+    ],
+    "common_mistake": "Installing an outdated version of Python",
+    "quiz_question": "What is the recommended way to install Python?"
+}

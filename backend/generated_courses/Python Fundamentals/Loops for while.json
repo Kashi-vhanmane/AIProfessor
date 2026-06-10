@@ -1,0 +1,20 @@
+{
+    "topic": "Loops (for, while)",
+    "explanation": "Loops are used to repeat a block of code for a specified number of times or until a condition is met.",
+    "real_life_example": "Processing a list of items",
+    "step_by_step_learning": [
+        "Understanding the syntax of loops",
+        "Using `for` loops to iterate over a sequence",
+        "Using `while` loops to repeat code until a condition is met",
+        "Combining multiple loop statements using conditional statements",
+        "Writing complex loop statements using nested for-while"
+    ],
+    "code_example": "fruits = ['apple', 'banana']; for fruit in fruits: print(fruit)",
+    "key_points": [
+        "Loops are used to repeat a block of code",
+        "The `for` loop is used to iterate over a sequence",
+        "The `while` loop is used to repeat code until a condition is met"
+    ],
+    "common_mistake": "Failing to define the loop variable correctly",
+    "quiz_question": "What is the purpose of using loops in programming?"
+}

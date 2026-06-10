@@ -1,0 +1,20 @@
+{
+    "topic": "Conditional Statements (if-else)",
+    "explanation": "Conditional statements are used to make decisions based on conditions. The `if` statement checks if a condition is true, and the `else` statement specifies an alternative action.",
+    "real_life_example": "Validating user input",
+    "step_by_step_learning": [
+        "Understanding the syntax of conditional statements",
+        "Using `if` statements to make decisions",
+        "Using `else` statements to specify alternative actions",
+        "Combining multiple conditions using logical operators",
+        "Writing complex conditional statements using nested if-else"
+    ],
+    "code_example": "x = 5; if x > 3: print('x is greater than 3')",
+    "key_points": [
+        "Conditional statements are used to make decisions",
+        "The `if` statement checks if a condition is true",
+        "The `else` statement specifies an alternative action"
+    ],
+    "common_mistake": "Failing to indent code correctly in conditional statements",
+    "quiz_question": "What is the purpose of using the `if-else` statement?"
+}
