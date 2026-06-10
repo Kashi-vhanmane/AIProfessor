@@ -1,0 +1,18 @@
+{
+    "topic": "Database (SQLite) in Flask",
+    "explanation": "Flask provides support for databases using SQLite. You can create a database and interact with it from your Flask app.",
+    "real_life_example": "For example, you can create a database to store user information and then use that data to personalize the user's experience.",
+    "step_by_step_learning": [
+        "Create a new route with `@app.route()`",
+        "Use SQLite to create a database and interact with it",
+        "Store and retrieve data from the database"
+    ],
+    "code_example": "",
+    "key_points": [
+        "Flask provides support for databases using SQLite",
+        "You can create a database and interact with it from your Flask app",
+        "Databases are used to store and retrieve data"
+    ],
+    "common_mistake": "Not understanding how to use SQLite",
+    "quiz_question": "What is Flask's database library?"
+}

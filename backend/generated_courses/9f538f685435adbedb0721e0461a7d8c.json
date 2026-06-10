@@ -1,0 +1,96 @@
+{
+    "course_name": "Python Web Development with Flask",
+    "topics": [
+        {
+            "topic": "What is Flask?",
+            "explanation": "Flask is a lightweight web framework in Python. It is used to build websites and APIs. It has a simple and minimal design that provides core features like routing, request handling, template rendering, and extensions.",
+            "real_life_example": "Flask is best suited for small to medium web applications. You can use it to build a blog, a portfolio website, or even an e-commerce platform.",
+            "step_by_step_learning": [
+                "Install Flask using pip: `pip install flask`",
+                "Create a new route in your Flask app using the `@app.route()` decorator",
+                "Use templates to render dynamic HTML pages with Jinja2",
+                "Add extensions to your Flask app as needed"
+            ],
+            "code_example": "",
+            "key_points": [
+                "Flask is lightweight and minimalistic",
+                "It provides core features for building web applications",
+                "You can add extensions as needed"
+            ],
+            "common_mistake": "Not understanding the difference between `@app.route()` and `add_url_rule()`",
+            "quiz_question": "What is Flask used for?"
+        },
+        {
+            "topic": "Routing in Flask",
+            "explanation": "Routing in Flask means connecting a URL to a function. When a user opens a URL, Flask runs the linked function and shows the response.",
+            "real_life_example": "For example, you can create a route for an about page and have it render a template with information about your project or team.",
+            "step_by_step_learning": [
+                "Create a new route using `@app.route()`",
+                "Define the URL pattern and the function to run when the URL is accessed",
+                "Use dynamic URLs by adding variables inside the route"
+            ],
+            "code_example": "",
+            "key_points": [
+                "Routing connects URLs to functions in Flask",
+                "You can create dynamic URLs with variables",
+                "Routing is used to handle requests and show responses"
+            ],
+            "common_mistake": "Not using `@app.route()` correctly",
+            "quiz_question": "What does routing do in Flask?"
+        },
+        {
+            "topic": "Templates in Flask",
+            "explanation": "Flask provides template rendering with Jinja2 to create dynamic web pages. You can render templates from Python code or HTML files.",
+            "real_life_example": "For example, you can render a template for an about page and have it display information about your project or team.",
+            "step_by_step_learning": [
+                "Create a new route with `@app.route()`",
+                "Use the `render_template()` function to render a template from Python code",
+                "Use HTML files as templates"
+            ],
+            "code_example": "",
+            "key_points": [
+                "Flask provides template rendering with Jinja2",
+                "You can render templates from Python code or HTML files",
+                "Templates are used to create dynamic web pages"
+            ],
+            "common_mistake": "Not understanding how to use `render_template()`",
+            "quiz_question": "What is Flask's template engine?"
+        },
+        {
+            "topic": "Forms and User Input in Flask",
+            "explanation": "Flask provides forms for handling user input. You can create forms using WTForms and validate user input.",
+            "real_life_example": "For example, you can create a form for users to enter their name and email address, and then validate the input before processing it.",
+            "step_by_step_learning": [
+                "Create a new route with `@app.route()`",
+                "Use WTForms to create a form and handle user input",
+                "Validate user input using WTForms"
+            ],
+            "code_example": "",
+            "key_points": [
+                "Flask provides forms for handling user input",
+                "You can create forms using WTForms",
+                "WTForms allows you to validate user input"
+            ],
+            "common_mistake": "Not understanding how to use WTForms",
+            "quiz_question": "What is Flask's form library?"
+        },
+        {
+            "topic": "Database (SQLite) in Flask",
+            "explanation": "Flask provides support for databases using SQLite. You can create a database and interact with it from your Flask app.",
+            "real_life_example": "For example, you can create a database to store user information and then use that data to personalize the user's experience.",
+            "step_by_step_learning": [
+                "Create a new route with `@app.route()`",
+                "Use SQLite to create a database and interact with it",
+                "Store and retrieve data from the database"
+            ],
+            "code_example": "",
+            "key_points": [
+                "Flask provides support for databases using SQLite",
+                "You can create a database and interact with it from your Flask app",
+                "Databases are used to store and retrieve data"
+            ],
+            "common_mistake": "Not understanding how to use SQLite",
+            "quiz_question": "What is Flask's database library?"
+        }
+    ]
+}

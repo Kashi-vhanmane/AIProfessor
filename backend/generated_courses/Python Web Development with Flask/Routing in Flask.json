@@ -1,0 +1,18 @@
+{
+    "topic": "Routing in Flask",
+    "explanation": "Routing in Flask means connecting a URL to a function. When a user opens a URL, Flask runs the linked function and shows the response.",
+    "real_life_example": "For example, you can create a route for an about page and have it render a template with information about your project or team.",
+    "step_by_step_learning": [
+        "Create a new route using `@app.route()`",
+        "Define the URL pattern and the function to run when the URL is accessed",
+        "Use dynamic URLs by adding variables inside the route"
+    ],
+    "code_example": "",
+    "key_points": [
+        "Routing connects URLs to functions in Flask",
+        "You can create dynamic URLs with variables",
+        "Routing is used to handle requests and show responses"
+    ],
+    "common_mistake": "Not using `@app.route()` correctly",
+    "quiz_question": "What does routing do in Flask?"
+}

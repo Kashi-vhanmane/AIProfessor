@@ -1,3 +1,5 @@
+import json
+
 from fastapi import FastAPI, UploadFile, File, HTTPException
 import os
 
@@ -16,7 +18,61 @@ from evaluate_teacher import evaluate_answer
 from fastapi.middleware.cors import CORSMiddleware
 
 app = FastAPI()
+COURSE_FOLDER = "generated_courses"
 
+@app.get("/topic/{course_name}/{topic_name}")
+def get_topic(course_name: str, topic_name: str):
+
+    # build correct file path
+    file_path = os.path.join(
+        COURSE_FOLDER,
+        course_name,
+        f"{topic_name}.json"
+    )
+
+    if not os.path.exists(file_path):
+        return {
+            "success": False,
+            "message": "Topic file not found",
+            "file_path": file_path
+        }
+
+    with open(file_path, "r", encoding="utf-8") as f:
+        data = json.load(f)
+
+    return {
+        "success": True,
+        "data": data
+    }
+
+@app.get("/courses")
+def get_courses():
+    courses = []
+
+    if not os.path.exists(COURSE_FOLDER):
+        return courses
+
+    for folder in os.listdir(COURSE_FOLDER):
+
+        course_json = os.path.join(
+            COURSE_FOLDER,
+            folder,
+            "course.json"
+        )
+
+        if os.path.exists(course_json):
+
+            with open(course_json, "r", encoding="utf-8") as f:
+                course = json.load(f)
+
+                courses.append({
+                    "course_name": course.get("course_name", folder),
+                    "topics": [
+                        t["topic"] for t in course.get("topics", [])
+                    ]
+                })
+
+    return courses
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[

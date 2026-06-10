@@ -1,0 +1,19 @@
+{
+    "topic": "What is Flask?",
+    "explanation": "Flask is a lightweight web framework in Python. It is used to build websites and APIs. It has a simple and minimal design that provides core features like routing, request handling, template rendering, and extensions.",
+    "real_life_example": "Flask is best suited for small to medium web applications. You can use it to build a blog, a portfolio website, or even an e-commerce platform.",
+    "step_by_step_learning": [
+        "Install Flask using pip: `pip install flask`",
+        "Create a new route in your Flask app using the `@app.route()` decorator",
+        "Use templates to render dynamic HTML pages with Jinja2",
+        "Add extensions to your Flask app as needed"
+    ],
+    "code_example": "",
+    "key_points": [
+        "Flask is lightweight and minimalistic",
+        "It provides core features for building web applications",
+        "You can add extensions as needed"
+    ],
+    "common_mistake": "Not understanding the difference between `@app.route()` and `add_url_rule()`",
+    "quiz_question": "What is Flask used for?"
+}

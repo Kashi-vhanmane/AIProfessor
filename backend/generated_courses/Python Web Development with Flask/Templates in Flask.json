@@ -1,0 +1,18 @@
+{
+    "topic": "Templates in Flask",
+    "explanation": "Flask provides template rendering with Jinja2 to create dynamic web pages. You can render templates from Python code or HTML files.",
+    "real_life_example": "For example, you can render a template for an about page and have it display information about your project or team.",
+    "step_by_step_learning": [
+        "Create a new route with `@app.route()`",
+        "Use the `render_template()` function to render a template from Python code",
+        "Use HTML files as templates"
+    ],
+    "code_example": "",
+    "key_points": [
+        "Flask provides template rendering with Jinja2",
+        "You can render templates from Python code or HTML files",
+        "Templates are used to create dynamic web pages"
+    ],
+    "common_mistake": "Not understanding how to use `render_template()`",
+    "quiz_question": "What is Flask's template engine?"
+}
